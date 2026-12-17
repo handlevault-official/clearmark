@@ -114,7 +114,7 @@
       transform: translateY(-1px);
     }
 
-    /* USERNAME FIELD */
+    /* SNIPPET MODE SWITCH */
     .config {
       margin: 24px 0 0;
       display: flex;
@@ -125,9 +125,10 @@
       color: var(--muted);
     }
 
-    .config label {
-      font-weight: 600;
-      color: var(--text);
+    .mode-btn.active {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
     }
 
     .config input {
@@ -138,7 +139,7 @@
       border: 1px solid var(--border);
       background: var(--surface);
       color: var(--text);
-      min-width: 200px;
+      min-width: 190px;
     }
 
     .config input:focus {
@@ -232,13 +233,21 @@
 
     .card-actions {
       display: flex;
+      flex-wrap: wrap;
       gap: 8px;
     }
 
-    .card-actions button {
+    .card-actions a.dl {
+      flex-basis: 100%;
+    }
+
+    .card-actions button,
+    .card-actions a.btn {
       flex: 1;
       padding: 8px 10px;
       font-size: 0.82rem;
+      text-align: center;
+      white-space: nowrap;
     }
 
     .copied {
@@ -284,11 +293,13 @@
       </div>
     </header>
 
-    <!-- USERNAME: snippets use <your-username> until the visitor types theirs -->
+
+    <!-- SNIPPET MODE: local assets/ path, or GitHub URL with <your-username> -->
     <div class="config">
-      <label for="usernameInput">GitHub username</label>
+      <button type="button" class="mode-btn active" data-mode="hosted">From GitHub (&lt;your-username&gt;)</button>
+      <button type="button" class="mode-btn" data-mode="local">Local file (assets/)</button>
       <input id="usernameInput" type="text" placeholder="your-username" autocomplete="off" spellcheck="false" />
-      <span>Snippets use <code>&lt;your-username&gt;</code> until you type yours. Use <code>handlevault-official</code> to load badges straight from this repo.</span>
+      <span id="modeHint">Replace &lt;your-username&gt; with the GitHub account that hosts your copy of clearmark (fork it first), or type it here. Remove the &lt; &gt; in the final link.</span>
     </div>
 
     <div class="filters" id="filters" role="group" aria-label="Filter badges by category"></div>
@@ -307,8 +318,8 @@
     /* ---------- CONFIG (edit here) ---------- */
     const REPO = "clearmark";                   // repo name
     const BRANCH = "main";                      // branch name
-    const ASSETS_DIR = "assets";                // folder that holds the .svg badges
-    const PLACEHOLDER = "<your-username>";      // shown in snippets until a username is typed
+    const ASSETS_DIR = "assets";                // folder that holds the .svg badges (users copy them here too)
+    const PLACEHOLDER = "<your-username>";      // shown in "From GitHub" snippets until a username is typed
 
     /* ---------- BADGE DATA (fallback if manifest.json is missing) ---------- */
     const FALLBACK_BADGES = [
@@ -352,6 +363,7 @@
     const state = {
       badges: FALLBACK_BADGES,
       category: "All",
+      mode: "hosted",     // "hosted" = raw.githubusercontent.com/<your-username>/... (default), "local" = assets/...
       username: ""
     };
 
@@ -360,6 +372,7 @@
     const filtersEl = document.getElementById("filters");
     const gridEl = document.getElementById("badgeGrid");
     const userEl = document.getElementById("usernameInput");
+    const hintEl = document.getElementById("modeHint");
 
     /* Works with manifest entries that still say "svg/..." — the id decides the file. */
     function badgeId(b) {
@@ -377,14 +390,31 @@
       return `https://raw.githubusercontent.com/${user}/${REPO}/${BRANCH}/${ASSETS_DIR}/${badgeId(b)}.svg`;
     }
 
-    themeBtn.addEventListener("click", () => {
-      const next = htmlEl.getAttribute("data-theme") === "dark" ? "light" : "dark";
-      htmlEl.setAttribute("data-theme", next);
+    function snippetUrl(b) {
+      return state.mode === "hosted" ? remoteUrl(b) : localPath(b);
+    }
+
+    document.querySelectorAll(".mode-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.mode = btn.dataset.mode;
+        document.querySelectorAll(".mode-btn").forEach((x) => x.classList.toggle("active", x === btn));
+        const hosted = state.mode === "hosted";
+        userEl.hidden = !hosted;
+        hintEl.textContent = hosted
+          ? "Replace <your-username> with the GitHub account that hosts your copy of clearmark (fork it first), or type it here. Remove the < > in the final link."
+          : "Download the SVG, put it in your own assets/ folder, then paste the snippet.";
+        renderGrid();
+      });
     });
 
     userEl.addEventListener("input", () => {
       state.username = userEl.value.replace(/[^A-Za-z0-9-]/g, "");
       renderGrid();
+    });
+
+    themeBtn.addEventListener("click", () => {
+      const next = htmlEl.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      htmlEl.setAttribute("data-theme", next);
     });
 
     function copyText(text, btn) {
@@ -424,7 +454,7 @@
       gridEl.innerHTML = "";
       list.forEach((b) => {
         const alt = `${b.label}: ${b.value}`;
-        const url = remoteUrl(b);
+        const url = snippetUrl(b); // local: assets/<id>.svg  |  hosted: raw.githubusercontent.com/<your-username>/...
         const md = `![${alt}](${url})`;
         const imgTag = `<img src="${url}" alt="${alt}" height="24" />`;
 
@@ -447,11 +477,12 @@
             <div class="card-actions" style="margin-top:10px;">
               <button type="button" class="copy-md">Copy Markdown</button>
               <button type="button" class="copy-html">Copy HTML</button>
+              <a class="btn dl" download>Download SVG</a>
             </div>
           </div>
         `;
 
-        /* textContent everywhere, so "<your-username>" is shown as text, not parsed as a tag */
+        /* textContent everywhere, so snippets are shown as text, not parsed as HTML */
         card.querySelector(".meta strong").textContent = b.label;
         card.querySelector(".meta span").append(` · ${b.value}`);
         card.querySelector(".cat").textContent = b.category;
@@ -468,6 +499,10 @@
           fb.textContent = `${alt} (add ${localPath(b)})`;
         });
         img.src = localPath(b);
+
+        const dl = card.querySelector(".dl");
+        dl.href = localPath(b);
+        dl.setAttribute("download", `${badgeId(b)}.svg`);
 
         card.querySelector(".copy-md").addEventListener("click", (e) => copyText(md, e.currentTarget));
         card.querySelector(".copy-html").addEventListener("click", (e) => copyText(imgTag, e.currentTarget));
