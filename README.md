@@ -130,7 +130,7 @@ They should only use a badge that honestly describes their project.
 
 Add this to your README so everyone knows what to do:
 
-## How to use
+## How to use:
 
 1. Pick the badge that matches your project (see the table above).
 2. Copy its Markdown snippet and paste it in your README, docs, or footer.
