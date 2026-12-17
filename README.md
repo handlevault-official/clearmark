@@ -95,35 +95,62 @@ YouTube descriptions don't render SVG badges or Markdown image syntax (`![alt](u
 2. In Docs, Markdown & README Files
 In GitHub repositories, Markdown docs, or documentation pages that support Markdown or raw HTML, link directly to the SVG badge in handlevault-official/clearmark (or your own fork):
 
-Option A — Markdown:
-![Audio: AI-Assisted](https://raw.githubusercontent.com/handlevault-official/clearmark/main/svg/ai-assisted-audio.svg)
+Other users only need the full URL of the badge. There's nothing to install or download.
 
-Option B — HTML (useful for sizing or alignment in docs):
-<img src="https://raw.githubusercontent.com/handlevault-official/clearmark/main/svg/code-human-reviewed.svg" alt="Code: Human-Reviewed" height="24" />
+Option 1: Copy and paste (easiest)
 
-1. Paste the snippet at the top of your `README.md`, inside a **Credits / Provenance** section of your docs, or in your project footer.
-2. Preview the page (`Ctrl/Cmd + Shift + V` in most Markdown editors or the **Preview** tab on GitHub) to confirm the SVG loads cleanly and matches your light/dark surface.
-3. Commit your changes—no build step or external script required.
+1. Open your README or the showcase: https://handlevault-official.github.io/clearmark/
+2. Copy the snippet for the badge that matches their project.
+3. Paste it into their own README.md or docs, then commit.
+
+For example, if their project has AI-assisted audio:
+
+![Audio: AI-Assisted](https://raw.githubusercontent.com/handlevault-official/clearmark/main/assets/ai-assisted-audio.svg)
+
+Option 2: HTML (for websites or blogs)
+
+<img src="https://raw.githubusercontent.com/handlevault-official/clearmark/main/assets/ai-assisted-audio.svg" alt="Audio: AI-Assisted" height="24" />
+
+Option 3: Download and host it themselves
+
+1. Download the .svg file.
+2. Put it in their own assets/ folder.
+3. Use a relative path: ![Audio: AI-Assisted](assets/ai-assisted-audio.svg)
+
+Which badge to pick
+
+If their project...	Badge
+Was edited by a person (video or pacing)	Pacing · Human-Led Edit
+Uses AI for audio or music	Audio · AI-Assisted
+Has a SynthID watermark on its media	Provenance · SynthID Tagged
+Had its code reviewed by a person	Code · Human-Reviewed
+Used AI to help write its docs	Docs · AI-Assisted
+
+They should only use a badge that honestly describes their project.
+
+Add this to your README so everyone knows what to do:
+
+## How to use
+
+1. Pick the badge that matches your project (see the table above).
+2. Copy its Markdown snippet and paste it in your README, docs, or footer.
+3. Commit. No install or build step needed.
+
+```md
+![Audio: AI-Assisted](https://raw.githubusercontent.com/handlevault-official/clearmark/main/assets/ai-assisted-audio.svg)
+```
+
+Only use badges that honestly describe your project.
 
 ## Transparency & Provenance
 
-Option A — Markdown:
-![Audio: AI-Assisted](https://raw.githubusercontent.com/handlevault-official/clearmark/main/svg/ai-assisted-audio.svg)
+![Pacing: Human-Led Edit](https://raw.githubusercontent.com/handlevault-official/clearmark/main/assets/human-led-edit.svg)
+![Audio: AI-Assisted](https://raw.githubusercontent.com/handlevault-official/clearmark/main/assets/ai-assisted-audio.svg)
+![Provenance: SynthID Tagged](https://raw.githubusercontent.com/handlevault-official/clearmark/main/assets/synthid-tagged.svg)
+![Code: Human-Reviewed](https://raw.githubusercontent.com/handlevault-official/clearmark/main/assets/code-human-reviewed.svg)
+![Docs: AI-Assisted](https://raw.githubusercontent.com/handlevault-official/clearmark/main/assets/docs-ai-assisted.svg)
 
-Option B — HTML (useful for sizing or alignment in docs):
-<img src="https://raw.githubusercontent.com/handlevault-official/clearmark/main/svg/code-human-reviewed.svg" alt="Code: Human-Reviewed" height="24" />
-
-1. Paste the snippet at the top of your `README.md`, inside a **Credits / Provenance** section of your docs, or in your project footer.
-2. Preview the page (`Ctrl/Cmd + Shift + V` in most Markdown editors or the **Preview** tab on GitHub) to confirm the SVG loads cleanly and matches your light/dark surface.
-3. Commit your changes—no build step or external script required.
-
-## Transparency & Provenance
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/handlevault-official/clearmark/main/svg/human-led-edit.svg" alt="Pacing: Human-Led Edit" height="24" />
-  <img src="https://raw.githubusercontent.com/handlevault-official/clearmark/main/svg/ai-assisted-audio.svg" alt="Audio: AI-Assisted" height="24" />
-  <img src="https://raw.githubusercontent.com/handlevault-official/clearmark/main/svg/code-human-reviewed.svg" alt="Code: Human-Reviewed" height="24" />
-</p>
+![Badge preview](https://raw.githubusercontent.com/handlevault-official/clearmark/main/assets/preview-grid.png)
 
 Part of **Handlevault Digital Atelier** (`crisp-suite-hub`) · [View clearmark showcase](https://handlevault-official.github.io/clearmark/)
 
