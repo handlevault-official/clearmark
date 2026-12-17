@@ -57,10 +57,13 @@ For creators who want clean, honest disclosure inside video or podcast descripti
 Mindfulness / Short-Form Content:
 [clearmark] Concept & curation: Human-led · Supporting tools: AI-assisted production with transparent disclosure.
 
-Quick Start
-1. Fork or Clone this repository:
-git clone [https://github.com/](https://github.com/)<your-username>/clearmark.git
+## Quick Start
 
+Live Demo / Preview: [https://handlevault-official.github.io/clearmark/](https://handlevault-official.github.io/clearmark/)
+
+1. **Fork or Clone** this repository:
+   ```bash
+   git clone [https://github.com/handlevault-official/clearmark.git](https://github.com/handlevault-official/clearmark.git)
 2. Pick your SVG from the /svg folder or copy the snippet directly from the table above.
 3. Customize colors or labels in any text editor—every badge is pure, readable SVG code.
 
