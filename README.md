@@ -53,3 +53,34 @@ For creators who want clean, honest disclosure inside video or podcast descripti
 **Ambient / AI-Assisted Music Loop:**
 ```text
 [clearmark] Audio: AI-assisted music (Google Flow Music / SynthID) · Pacing & transitions: Human-curated fade-in/fade-out.
+
+Mindfulness / Short-Form Content:
+[clearmark] Concept & curation: Human-led · Supporting tools: AI-assisted production with transparent disclosure.
+
+Quick Start
+1. Fork or Clone this repository:
+git clone [https://github.com/](https://github.com/)<your-username>/clearmark.git
+
+2. Pick your SVG from the /svg folder or copy the snippet directly from the table above.
+3. Customize colors or labels in any text editor—every badge is pure, readable SVG code.
+
+Folder Structure:
+clearmark/
+├── assets/
+│   ├── banner.png          # Hero banner for README
+│   └── preview-grid.png    # Light/dark badge showcase
+├── svg/
+│   ├── human-led-edit.svg
+│   ├── ai-assisted-audio.svg
+│   ├── synthid-tagged.svg
+│   ├── code-human-reviewed.svg
+│   └── docs-ai-assisted.svg
+├── LICENSE
+└── README.md
+
+Contributing
+Have a practical transparency label that creators or devs need? Open a Pull Request or start an Issue with your suggested label and use case.
+<div align="center">
+Maintained by Handlevault Digital Atelier (crisp-suite-hub)
+Released under the MIT License.
+</div>
