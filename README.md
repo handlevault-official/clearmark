@@ -144,8 +144,6 @@ Only use badges that honestly describe your project.
 
 ## Transparency & Provenance
 
-## Transparency
-
 ![Audio: AI-Assisted](https://raw.githubusercontent.com/handlevault-official/clearmark/main/assets/ai-assisted-audio.svg)
 ![Pacing: Human-Led Edit](https://raw.githubusercontent.com/handlevault-official/clearmark/main/assets/human-led-edit.svg)
 
