@@ -1,0 +1,170 @@
+<!-- clearmark badge preview — 1280x720 — export to assets/preview-grid.png -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="clearmark badge preview on dark and light surfaces" xmlns:c2pa="http://c2pa.org/manifest">
+  <title>clearmark — Badge Preview</title>
+  <rect width="1280" height="720" fill="#f1f5f9"/>
+
+  <!-- HEADER -->
+  <text x="64" y="68" font-family='ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="26" font-weight="700" letter-spacing="-0.5" fill="#0f172a">clearmark — Badge Preview</text>
+  <text x="1216" y="68" text-anchor="end" font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace' font-size="13" fill="#64748b">5 badges · dark &amp; light</text>
+
+  <!-- Dark Surface panel -->
+  <rect x="64.5" y="100.5" width="567" height="515" rx="12" fill="#0d1117" stroke="#30363d"/>
+  <text x="96" y="143" font-family='ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="15" font-weight="600" letter-spacing="0.4" fill="#e6edf3">Dark Surface</text>
+  <line x1="64" y1="168.5" x2="632" y2="168.5" stroke="#30363d"/>
+  <!-- Badge: Pacing | Human-Led Edit -->
+  <g transform="translate(96 192) scale(1.5)" font-family='ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11" font-weight="600">
+    <clipPath id="pvD-human-led-edit"><rect width="166" height="24" rx="6"/></clipPath>
+    <g clip-path="url(#pvD-human-led-edit)">
+      <rect width="58" height="24" fill="#334155"/>
+      <rect x="58" width="108" height="24" fill="#111827"/>
+    </g>
+    <rect x="0.5" y="0.5" width="165" height="23" rx="5.5" fill="none" stroke="#94a3b8" stroke-opacity="0.35"/>
+    <g fill="#ffffff">
+      <text x="10" y="16" textLength="38" lengthAdjust="spacingAndGlyphs">Pacing</text>
+      <text x="68" y="16" textLength="88" lengthAdjust="spacingAndGlyphs">Human-Led Edit</text>
+    </g>
+  </g>
+  <text x="600" y="214" text-anchor="end" font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace' font-size="12" fill="#6e7681">svg/human-led-edit.svg</text>
+  <line x1="96" y1="252.5" x2="600" y2="252.5" stroke="#30363d"/>
+  <!-- Badge: Audio | AI-Assisted -->
+  <g transform="translate(96 276) scale(1.5)" font-family='ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11" font-weight="600">
+    <clipPath id="pvD-ai-assisted-audio"><rect width="142" height="24" rx="6"/></clipPath>
+    <g clip-path="url(#pvD-ai-assisted-audio)">
+      <rect width="54" height="24" fill="#334155"/>
+      <rect x="54" width="88" height="24" fill="#2563eb"/>
+    </g>
+    <rect x="0.5" y="0.5" width="141" height="23" rx="5.5" fill="none" stroke="#94a3b8" stroke-opacity="0.35"/>
+    <g fill="#ffffff">
+      <text x="10" y="16" textLength="34" lengthAdjust="spacingAndGlyphs">Audio</text>
+      <text x="64" y="16" textLength="68" lengthAdjust="spacingAndGlyphs">AI-Assisted</text>
+    </g>
+  </g>
+  <text x="600" y="298" text-anchor="end" font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace' font-size="12" fill="#6e7681">svg/ai-assisted-audio.svg</text>
+  <line x1="96" y1="336.5" x2="600" y2="336.5" stroke="#30363d"/>
+  <!-- Badge: Provenance | SynthID Tagged -->
+  <g transform="translate(96 360) scale(1.5)" font-family='ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11" font-weight="600">
+    <clipPath id="pvD-synthid-tagged"><rect width="186" height="24" rx="6"/></clipPath>
+    <g clip-path="url(#pvD-synthid-tagged)">
+      <rect width="80" height="24" fill="#334155"/>
+      <rect x="80" width="106" height="24" fill="#0d9488"/>
+    </g>
+    <rect x="0.5" y="0.5" width="185" height="23" rx="5.5" fill="none" stroke="#94a3b8" stroke-opacity="0.35"/>
+    <g fill="#ffffff">
+      <text x="10" y="16" textLength="60" lengthAdjust="spacingAndGlyphs">Provenance</text>
+      <text x="90" y="16" textLength="86" lengthAdjust="spacingAndGlyphs">SynthID Tagged</text>
+    </g>
+  </g>
+  <text x="600" y="382" text-anchor="end" font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace' font-size="12" fill="#6e7681">svg/synthid-tagged.svg</text>
+  <line x1="96" y1="420.5" x2="600" y2="420.5" stroke="#30363d"/>
+  <!-- Badge: Code | Human-Reviewed -->
+  <g transform="translate(96 444) scale(1.5)" font-family='ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11" font-weight="600">
+    <clipPath id="pvD-code-human-reviewed"><rect width="158" height="24" rx="6"/></clipPath>
+    <g clip-path="url(#pvD-code-human-reviewed)">
+      <rect width="48" height="24" fill="#334155"/>
+      <rect x="48" width="110" height="24" fill="#4f46e5"/>
+    </g>
+    <rect x="0.5" y="0.5" width="157" height="23" rx="5.5" fill="none" stroke="#94a3b8" stroke-opacity="0.35"/>
+    <g fill="#ffffff">
+      <text x="10" y="16" textLength="28" lengthAdjust="spacingAndGlyphs">Code</text>
+      <text x="58" y="16" textLength="90" lengthAdjust="spacingAndGlyphs">Human-Reviewed</text>
+    </g>
+  </g>
+  <text x="600" y="466" text-anchor="end" font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace' font-size="12" fill="#6e7681">svg/code-human-reviewed.svg</text>
+  <line x1="96" y1="504.5" x2="600" y2="504.5" stroke="#30363d"/>
+  <!-- Badge: Docs | AI-Assisted -->
+  <g transform="translate(96 528) scale(1.5)" font-family='ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11" font-weight="600">
+    <clipPath id="pvD-docs-ai-assisted"><rect width="138" height="24" rx="6"/></clipPath>
+    <g clip-path="url(#pvD-docs-ai-assisted)">
+      <rect width="50" height="24" fill="#334155"/>
+      <rect x="50" width="88" height="24" fill="#64748b"/>
+    </g>
+    <rect x="0.5" y="0.5" width="137" height="23" rx="5.5" fill="none" stroke="#94a3b8" stroke-opacity="0.35"/>
+    <g fill="#ffffff">
+      <text x="10" y="16" textLength="30" lengthAdjust="spacingAndGlyphs">Docs</text>
+      <text x="60" y="16" textLength="68" lengthAdjust="spacingAndGlyphs">AI-Assisted</text>
+    </g>
+  </g>
+  <text x="600" y="550" text-anchor="end" font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace' font-size="12" fill="#6e7681">svg/docs-ai-assisted.svg</text>
+
+  <!-- Light Surface panel -->
+  <rect x="648.5" y="100.5" width="567" height="515" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="680" y="143" font-family='ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="15" font-weight="600" letter-spacing="0.4" fill="#1f2328">Light Surface</text>
+  <line x1="648" y1="168.5" x2="1216" y2="168.5" stroke="#d8dee4"/>
+  <!-- Badge: Pacing | Human-Led Edit -->
+  <g transform="translate(680 192) scale(1.5)" font-family='ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11" font-weight="600">
+    <clipPath id="pvL-human-led-edit"><rect width="166" height="24" rx="6"/></clipPath>
+    <g clip-path="url(#pvL-human-led-edit)">
+      <rect width="58" height="24" fill="#334155"/>
+      <rect x="58" width="108" height="24" fill="#111827"/>
+    </g>
+    <rect x="0.5" y="0.5" width="165" height="23" rx="5.5" fill="none" stroke="#94a3b8" stroke-opacity="0.35"/>
+    <g fill="#ffffff">
+      <text x="10" y="16" textLength="38" lengthAdjust="spacingAndGlyphs">Pacing</text>
+      <text x="68" y="16" textLength="88" lengthAdjust="spacingAndGlyphs">Human-Led Edit</text>
+    </g>
+  </g>
+  <text x="1184" y="214" text-anchor="end" font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace' font-size="12" fill="#656d76">svg/human-led-edit.svg</text>
+  <line x1="680" y1="252.5" x2="1184" y2="252.5" stroke="#d8dee4"/>
+  <!-- Badge: Audio | AI-Assisted -->
+  <g transform="translate(680 276) scale(1.5)" font-family='ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11" font-weight="600">
+    <clipPath id="pvL-ai-assisted-audio"><rect width="142" height="24" rx="6"/></clipPath>
+    <g clip-path="url(#pvL-ai-assisted-audio)">
+      <rect width="54" height="24" fill="#334155"/>
+      <rect x="54" width="88" height="24" fill="#2563eb"/>
+    </g>
+    <rect x="0.5" y="0.5" width="141" height="23" rx="5.5" fill="none" stroke="#94a3b8" stroke-opacity="0.35"/>
+    <g fill="#ffffff">
+      <text x="10" y="16" textLength="34" lengthAdjust="spacingAndGlyphs">Audio</text>
+      <text x="64" y="16" textLength="68" lengthAdjust="spacingAndGlyphs">AI-Assisted</text>
+    </g>
+  </g>
+  <text x="1184" y="298" text-anchor="end" font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace' font-size="12" fill="#656d76">svg/ai-assisted-audio.svg</text>
+  <line x1="680" y1="336.5" x2="1184" y2="336.5" stroke="#d8dee4"/>
+  <!-- Badge: Provenance | SynthID Tagged -->
+  <g transform="translate(680 360) scale(1.5)" font-family='ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11" font-weight="600">
+    <clipPath id="pvL-synthid-tagged"><rect width="186" height="24" rx="6"/></clipPath>
+    <g clip-path="url(#pvL-synthid-tagged)">
+      <rect width="80" height="24" fill="#334155"/>
+      <rect x="80" width="106" height="24" fill="#0d9488"/>
+    </g>
+    <rect x="0.5" y="0.5" width="185" height="23" rx="5.5" fill="none" stroke="#94a3b8" stroke-opacity="0.35"/>
+    <g fill="#ffffff">
+      <text x="10" y="16" textLength="60" lengthAdjust="spacingAndGlyphs">Provenance</text>
+      <text x="90" y="16" textLength="86" lengthAdjust="spacingAndGlyphs">SynthID Tagged</text>
+    </g>
+  </g>
+  <text x="1184" y="382" text-anchor="end" font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace' font-size="12" fill="#656d76">svg/synthid-tagged.svg</text>
+  <line x1="680" y1="420.5" x2="1184" y2="420.5" stroke="#d8dee4"/>
+  <!-- Badge: Code | Human-Reviewed -->
+  <g transform="translate(680 444) scale(1.5)" font-family='ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11" font-weight="600">
+    <clipPath id="pvL-code-human-reviewed"><rect width="158" height="24" rx="6"/></clipPath>
+    <g clip-path="url(#pvL-code-human-reviewed)">
+      <rect width="48" height="24" fill="#334155"/>
+      <rect x="48" width="110" height="24" fill="#4f46e5"/>
+    </g>
+    <rect x="0.5" y="0.5" width="157" height="23" rx="5.5" fill="none" stroke="#94a3b8" stroke-opacity="0.35"/>
+    <g fill="#ffffff">
+      <text x="10" y="16" textLength="28" lengthAdjust="spacingAndGlyphs">Code</text>
+      <text x="58" y="16" textLength="90" lengthAdjust="spacingAndGlyphs">Human-Reviewed</text>
+    </g>
+  </g>
+  <text x="1184" y="466" text-anchor="end" font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace' font-size="12" fill="#656d76">svg/code-human-reviewed.svg</text>
+  <line x1="680" y1="504.5" x2="1184" y2="504.5" stroke="#d8dee4"/>
+  <!-- Badge: Docs | AI-Assisted -->
+  <g transform="translate(680 528) scale(1.5)" font-family='ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11" font-weight="600">
+    <clipPath id="pvL-docs-ai-assisted"><rect width="138" height="24" rx="6"/></clipPath>
+    <g clip-path="url(#pvL-docs-ai-assisted)">
+      <rect width="50" height="24" fill="#334155"/>
+      <rect x="50" width="88" height="24" fill="#64748b"/>
+    </g>
+    <rect x="0.5" y="0.5" width="137" height="23" rx="5.5" fill="none" stroke="#94a3b8" stroke-opacity="0.35"/>
+    <g fill="#ffffff">
+      <text x="10" y="16" textLength="30" lengthAdjust="spacingAndGlyphs">Docs</text>
+      <text x="60" y="16" textLength="68" lengthAdjust="spacingAndGlyphs">AI-Assisted</text>
+    </g>
+  </g>
+  <text x="1184" y="550" text-anchor="end" font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace' font-size="12" fill="#656d76">svg/docs-ai-assisted.svg</text>
+
+  <!-- FOOTER -->
+  <text x="640" y="668" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace' font-size="14" fill="#64748b">handlevault-official/clearmark</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo4M2ZiOGU4Ni02NWMyLTRlNDQtYTViYi02YWMxMTU0MmU4OTkAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaAkOjm8O1LnV5naDKRqp6kQAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo2ZWQyY2Q4Yi05MzdhLTQ0N2UtOWRjNS1jMWFkODU2MzI3ZGNscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo47FlY/JAJW0ohyIDAzJrIAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggN4JkQbojsPOzBp19YrIF+E6nmtWRwcOFTPBjHOxBiB6kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaAKRl1rxL0h2/ckkx5cGDlgAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYILWEm+YCifzNNhyGUEVmuqvN1d9+lb+cRpQVAu0y4vA+ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTD+Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjgzZmI4ZTg2LTY1YzItNGU0NC1hNWJiLTZhYzExNTQyZTg5OS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjQ3ZGU2ODE1LTcxODctNDYzYi04NzhmLTc4NzVmYTJmYmNiMnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCA3gmRBuiOw87MGnX1isgX4Tqea1ZHBw4VM8GMc7EGIHqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgglUCJ/WzlwhLhu8Qpk6ETS6BkU8Ls4F2dZsfxBmZlrP6iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggqjgfjxjm4x2TnfrV/JPEk0wM6c72g7AAcRYhJkppCll0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQDfXiQsrECb/63ClkWPDp9ryH93eV9E1IA0p8cw9v4axNetWb5K9Av2QyTt7o7g6fPUY8/a52yRzcGFsQZi8gnw=</c2pa:manifest></metadata></svg>
