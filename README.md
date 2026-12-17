@@ -142,12 +142,25 @@ Add this to your README so everyone knows what to do:
 
 Only use badges that honestly describe your project.
 
-## Transparency & Provenance
+## Transparency & Provenance:
+
+1. YouTube Descriptions (Plain-Text Label + Disclosure)
+Because YouTube descriptions render plain text rather than SVG images or Markdown image links, use a bracketed channel/project label with the [clearmark] disclosure line:
+[Tiny Joy Beats & Cloud Kingdom Radio· clearmark] Audio: AI-Assisted (Google Flow Music / SynthID) · Pacing & transitions: Human-Led Edit · clearmark]
+[Tiny Love Track · clearmark] Audio: AI-Assisted (Google Flow Music / SynthID) · Pacing & transitions: Human-Led Edit
+· clearmark]
+Example of how it appears to viewers inside a video description:
+Credits & Transparency
+[Tiny Joy Beats · clearmark] Audio: AI-Assisted (Google Flow Music / SynthID) · Pacing & transitions: Human-Led Edit
+2. GitHub README.md & Markdown Docs (Rendered SVG Badges)
+On GitHub and Markdown pages that support image syntax, link directly to the badge files in handlevault-official/clearmark. Make sure the folder name (assets/ vs. svg/) matches where your .svg files are stored in the repository:
 
 ![Audio: AI-Assisted](https://raw.githubusercontent.com/handlevault-official/clearmark/main/assets/ai-assisted-audio.svg)
 ![Pacing: Human-Led Edit](https://raw.githubusercontent.com/handlevault-official/clearmark/main/assets/human-led-edit.svg)
 
 Part of **Handlevault Digital Atelier** (`crisp-suite-hub`) · Disclosure badges by [clearmark](https://handlevault-official.github.io/clearmark/)
+
+Verification: Save README.md and open the Preview tab on GitHub to confirm both SVG badges render cleanly with no broken image icons.
 
 Contributing
 Have a practical transparency label that creators or devs need? Open a Pull Request or start an Issue with your suggested label and use case.
