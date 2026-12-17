@@ -158,6 +158,10 @@ On GitHub and Markdown pages that support image syntax, link directly to the bad
 
 ![Audio: AI-Assisted](https://raw.githubusercontent.com/handlevault-official/clearmark/main/assets/ai-assisted-audio.svg)
 ![Pacing: Human-Led Edit](https://raw.githubusercontent.com/handlevault-official/clearmark/main/assets/human-led-edit.svg)
+![Provenance: SynthID Tagged](https://raw.githubusercontent.com/handlevault-official/clearmark/main/assets/synthid-tagged.svg)
+
+Music generated with Google Flow Music. Video edited by Handlevault Digital Atelier.
+Disclosure badges by [clearmark](https://handlevault-official.github.io/clearmark/)
 
 Part of **Handlevault Digital Atelier** (`crisp-suite-hub`) · Disclosure badges by [clearmark](https://handlevault-official.github.io/clearmark/)
 
