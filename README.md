@@ -38,13 +38,13 @@ Copy the Markdown or HTML snippet directly into your `README.md`, website footer
 
 | Badge | Category | Markdown Snippet |
 | :--- | :--- | :--- |
-| ![Human-Led Edit](https://img.shields.io/badge/Pacing-Human--Led%20Edit-111827?style=flat-square) | Audio / Video | `![Human-Led Edit](https://raw.githubusercontent.com/<your-username>/clearmark/main/svg/human-led-edit.svg)` |
-| ![AI-Assisted Audio](https://img.shields.io/badge/Audio-AI--Assisted-2563eb?style=flat-square) | Music / Sound | `![AI-Assisted Audio](https://raw.githubusercontent.com/<your-username>/clearmark/main/svg/ai-assisted-audio.svg)` |
-| ![SynthID Tagged](https://img.shields.io/badge/Provenance-SynthID%20Tagged-0d9488?style=flat-square) | Verification | `![SynthID Tagged](https://raw.githubusercontent.com/<your-username>/clearmark/main/svg/synthid-tagged.svg)` |
-| ![Code Human-Reviewed](https://img.shields.io/badge/Code-Human--Reviewed-4f46e5?style=flat-square) | Software | `![Code Human-Reviewed](https://raw.githubusercontent.com/<your-username>/clearmark/main/svg/code-human-reviewed.svg)` |
-| ![Docs AI-Assisted](https://img.shields.io/badge/Docs-AI--Assisted-64748b?style=flat-square) | Documentation | `![Docs AI-Assisted](https://raw.githubusercontent.com/<your-username>/clearmark/main/svg/docs-ai-assisted.svg)` |
+| ![Human-Led Edit](https://raw.githubusercontent.com/handlevault-official/clearmark/main/assets/human-led-edit.svg) | Audio / Video | `![Human-Led Edit](https://raw.githubusercontent.com/handlevault-official/clearmark/main/assets/human-led-edit.svg)` |
+| ![AI-Assisted Audio](https://raw.githubusercontent.com/handlevault-official/clearmark/main/assets/ai-assisted-audio.svg) | Music / Sound | `![AI-Assisted Audio](https://raw.githubusercontent.com/handlevault-official/clearmark/main/assets/ai-assisted-audio.svg)` |
+| ![SynthID Tagged](https://raw.githubusercontent.com/handlevault-official/clearmark/main/assets/synthid-tagged.svg) | Verification | `![SynthID Tagged](https://raw.githubusercontent.com/handlevault-official/clearmark/main/assets/synthid-tagged.svg)` |
+| ![Code Human-Reviewed](https://raw.githubusercontent.com/handlevault-official/clearmark/main/assets/code-human-reviewed.svg) | Software | `![Code Human-Reviewed](https://raw.githubusercontent.com/handlevault-official/clearmark/main/assets/code-human-reviewed.svg)` |
+| ![Docs AI-Assisted](https://raw.githubusercontent.com/handlevault-official/clearmark/main/assets/docs-ai-assisted.svg) | Documentation | `![Docs AI-Assisted](https://raw.githubusercontent.com/handlevault-official/clearmark/main/assets/docs-ai-assisted.svg)` |
 
----
+Only use badges that honestly describe your project.
 
 ## YouTube & Audio Descriptions
 
