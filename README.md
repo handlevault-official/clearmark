@@ -144,11 +144,8 @@ Only use badges that honestly describe your project.
 
 ## Transparency & Provenance
 
-![Pacing: Human-Led Edit](https://raw.githubusercontent.com/handlevault-official/clearmark/main/assets/human-led-edit.svg)
 ![Audio: AI-Assisted](https://raw.githubusercontent.com/handlevault-official/clearmark/main/assets/ai-assisted-audio.svg)
-![Provenance: SynthID Tagged](https://raw.githubusercontent.com/handlevault-official/clearmark/main/assets/synthid-tagged.svg)
-![Code: Human-Reviewed](https://raw.githubusercontent.com/handlevault-official/clearmark/main/assets/code-human-reviewed.svg)
-![Docs: AI-Assisted](https://raw.githubusercontent.com/handlevault-official/clearmark/main/assets/docs-ai-assisted.svg)
+![Pacing: Human-Led Edit](https://raw.githubusercontent.com/handlevault-official/clearmark/main/assets/human-led-edit.svg)
 
 ![Badge preview](https://raw.githubusercontent.com/handlevault-official/clearmark/main/assets/preview-grid.png)
 
