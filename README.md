@@ -10,6 +10,8 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-0f172a?style=flat-square)](LICENSE)
 [![Zero Dependencies](https://img.shields.io/badge/Dependencies-Zero-059669?style=flat-square)](#)
 [![Built by Handlevault](https://img.shields.io/badge/Handlevault-Digital%20Atelier-6366f1?style=flat-square)](#)
+[![Support me on Ko-fi](https://img.shields.io/badge/Support_on_Ko--fi-FF5E5B?style=flat-square&logo=ko-fi&logoColor=white)](https://ko-fi.com/handlevaultofficial)
+
 
 [Preview Badges](#-badge-collection) • [YouTube & Audio Snippets](#-youtube--audio-descriptions) • [How to Use](#-quick-start)
 
