@@ -144,12 +144,12 @@ Only use badges that honestly describe your project.
 
 ## Transparency & Provenance
 
+## Transparency
+
 ![Audio: AI-Assisted](https://raw.githubusercontent.com/handlevault-official/clearmark/main/assets/ai-assisted-audio.svg)
 ![Pacing: Human-Led Edit](https://raw.githubusercontent.com/handlevault-official/clearmark/main/assets/human-led-edit.svg)
 
-![Badge preview](https://raw.githubusercontent.com/handlevault-official/clearmark/main/assets/preview-grid.png)
-
-Part of **Handlevault Digital Atelier** (`crisp-suite-hub`) · [View clearmark showcase](https://handlevault-official.github.io/clearmark/)
+Part of **Handlevault Digital Atelier** (`crisp-suite-hub`) · Disclosure badges by [clearmark](https://handlevault-official.github.io/clearmark/)
 
 Contributing
 Have a practical transparency label that creators or devs need? Open a Pull Request or start an Issue with your suggested label and use case.
