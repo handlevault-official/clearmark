@@ -1,0 +1,27 @@
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# Editors & IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Local backups & temporary working files
+*.bak
+*.tmp
+*.temp
+*.log
+local-drafts/
+
+# Node / build artifacts (in case you add build scripts later)
+node_modules/
+dist/
