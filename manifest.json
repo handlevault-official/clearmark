@@ -1,0 +1,59 @@
+{
+  "name": "clearmark",
+  "version": "1.0.0",
+  "description": "Minimalist SVG badges and copy-paste disclosure snippets for honest AI transparency across code, audio, and creative workflows.",
+  "homepage": "https://handlevault-official.github.io/clearmark/",
+  "repository": "https://github.com/handlevault-official/clearmark",
+  "author": {
+    "name": "Handlevault Digital Atelier",
+    "suite": "crisp-suite-hub"
+  },
+  "license": "MIT",
+  "badges": [
+    {
+      "id": "human-led-edit",
+      "label": "Pacing",
+      "value": "Human-Led Edit",
+      "category": "Audio / Video",
+      "file": "svg/human-led-edit.svg",
+      "rawUrl": "https://raw.githubusercontent.com/handlevault-official/clearmark/main/svg/human-led-edit.svg",
+      "summary": "Pacing, cuts, and transitions are shaped and curated by a human."
+    },
+    {
+      "id": "ai-assisted-audio",
+      "label": "Audio",
+      "value": "AI-Assisted",
+      "category": "Music / Sound",
+      "file": "svg/ai-assisted-audio.svg",
+      "rawUrl": "https://raw.githubusercontent.com/handlevault-official/clearmark/main/svg/ai-assisted-audio.svg",
+      "summary": "Audio or background music generated or assisted by AI tools."
+    },
+    {
+      "id": "synthid-tagged",
+      "label": "Provenance",
+      "value": "SynthID Tagged",
+      "category": "Verification",
+      "file": "svg/synthid-tagged.svg",
+      "rawUrl": "https://raw.githubusercontent.com/handlevault-official/clearmark/main/svg/synthid-tagged.svg",
+      "summary": "Includes SynthID provenance markers for transparent AI identification."
+    },
+    {
+      "id": "code-human-reviewed",
+      "label": "Code",
+      "value": "Human-Reviewed",
+      "category": "Software",
+      "file": "svg/code-human-reviewed.svg",
+      "rawUrl": "https://raw.githubusercontent.com/handlevault-official/clearmark/main/svg/code-human-reviewed.svg",
+      "summary": "Code was written or assisted with AI and reviewed by a human developer."
+    },
+    {
+      "id": "docs-ai-assisted",
+      "label": "Docs",
+      "value": "AI-Assisted",
+      "category": "Documentation",
+      "file": "svg/docs-ai-assisted.svg",
+      "rawUrl": "https://raw.githubusercontent.com/handlevault-official/clearmark/main/svg/docs-ai-assisted.svg",
+      "summary": "Documentation drafted or structured with AI assistance and verified for clarity."
+    }
+  ]
+}
