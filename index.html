@@ -114,11 +114,53 @@
       transform: translateY(-1px);
     }
 
+    /* USERNAME FIELD */
+    .config {
+      margin: 24px 0 0;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .config label {
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .config input {
+      font: inherit;
+      font-size: 0.875rem;
+      padding: 8px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      min-width: 200px;
+    }
+
+    .config input:focus {
+      outline: none;
+      border-color: var(--accent);
+    }
+
+    .config code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.8rem;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 1px 6px;
+      color: var(--text);
+    }
+
     .filters {
       display: flex;
       flex-wrap: wrap;
       gap: 8px;
-      margin: 26px 0 22px;
+      margin: 20px 0 22px;
     }
 
     .filter-btn.active {
@@ -242,6 +284,13 @@
       </div>
     </header>
 
+    <!-- USERNAME: snippets use <your-username> until the visitor types theirs -->
+    <div class="config">
+      <label for="usernameInput">GitHub username</label>
+      <input id="usernameInput" type="text" placeholder="your-username" autocomplete="off" spellcheck="false" />
+      <span>Snippets use <code>&lt;your-username&gt;</code> until you type yours. Use <code>handlevault-official</code> to load badges straight from this repo.</span>
+    </div>
+
     <div class="filters" id="filters" role="group" aria-label="Filter badges by category"></div>
     <main class="grid" id="badgeGrid"></main>
 
@@ -255,14 +304,19 @@
   </div>
 
   <script>
+    /* ---------- CONFIG (edit here) ---------- */
+    const REPO = "clearmark";                   // repo name
+    const BRANCH = "main";                      // branch name
+    const ASSETS_DIR = "assets";                // folder that holds the .svg badges
+    const PLACEHOLDER = "<your-username>";      // shown in snippets until a username is typed
+
+    /* ---------- BADGE DATA (fallback if manifest.json is missing) ---------- */
     const FALLBACK_BADGES = [
       {
         id: "human-led-edit",
         label: "Pacing",
         value: "Human-Led Edit",
         category: "Audio / Video",
-        file: "svg/human-led-edit.svg",
-        rawUrl: "https://raw.githubusercontent.com/handlevault-official/clearmark/main/svg/human-led-edit.svg",
         summary: "Pacing, cuts, and transitions are shaped and curated by a human."
       },
       {
@@ -270,8 +324,6 @@
         label: "Audio",
         value: "AI-Assisted",
         category: "Music / Sound",
-        file: "svg/ai-assisted-audio.svg",
-        rawUrl: "https://raw.githubusercontent.com/handlevault-official/clearmark/main/svg/ai-assisted-audio.svg",
         summary: "Audio or background music generated or assisted by AI tools."
       },
       {
@@ -279,8 +331,6 @@
         label: "Provenance",
         value: "SynthID Tagged",
         category: "Verification",
-        file: "svg/synthid-tagged.svg",
-        rawUrl: "https://raw.githubusercontent.com/handlevault-official/clearmark/main/svg/synthid-tagged.svg",
         summary: "Includes SynthID provenance markers for transparent AI identification."
       },
       {
@@ -288,8 +338,6 @@
         label: "Code",
         value: "Human-Reviewed",
         category: "Software",
-        file: "svg/code-human-reviewed.svg",
-        rawUrl: "https://raw.githubusercontent.com/handlevault-official/clearmark/main/svg/code-human-reviewed.svg",
         summary: "Code was written or assisted with AI and reviewed by a human developer."
       },
       {
@@ -297,25 +345,46 @@
         label: "Docs",
         value: "AI-Assisted",
         category: "Documentation",
-        file: "svg/docs-ai-assisted.svg",
-        rawUrl: "https://raw.githubusercontent.com/handlevault-official/clearmark/main/svg/docs-ai-assisted.svg",
         summary: "Documentation drafted or structured with AI assistance and verified for clarity."
       }
     ];
 
     const state = {
       badges: FALLBACK_BADGES,
-      category: "All"
+      category: "All",
+      username: ""
     };
 
     const htmlEl = document.documentElement;
     const themeBtn = document.getElementById("themeToggle");
     const filtersEl = document.getElementById("filters");
     const gridEl = document.getElementById("badgeGrid");
+    const userEl = document.getElementById("usernameInput");
+
+    /* Works with manifest entries that still say "svg/..." — the id decides the file. */
+    function badgeId(b) {
+      if (b.id) return b.id;
+      const name = (b.file || "").split("/").pop() || "";
+      return name.replace(/\.svg$/i, "");
+    }
+
+    function localPath(b) {
+      return `${ASSETS_DIR}/${badgeId(b)}.svg`;
+    }
+
+    function remoteUrl(b) {
+      const user = state.username.trim() || PLACEHOLDER;
+      return `https://raw.githubusercontent.com/${user}/${REPO}/${BRANCH}/${ASSETS_DIR}/${badgeId(b)}.svg`;
+    }
 
     themeBtn.addEventListener("click", () => {
       const next = htmlEl.getAttribute("data-theme") === "dark" ? "light" : "dark";
       htmlEl.setAttribute("data-theme", next);
+    });
+
+    userEl.addEventListener("input", () => {
+      state.username = userEl.value.replace(/[^A-Za-z0-9-]/g, "");
+      renderGrid();
     });
 
     function copyText(text, btn) {
@@ -354,31 +423,51 @@
 
       gridEl.innerHTML = "";
       list.forEach((b) => {
-        const md = `![${b.label}: ${b.value}](${b.rawUrl})`;
-        const imgTag = `<img src="${b.rawUrl}" alt="${b.label}: ${b.value}" />`;
+        const alt = `${b.label}: ${b.value}`;
+        const url = remoteUrl(b);
+        const md = `![${alt}](${url})`;
+        const imgTag = `<img src="${url}" alt="${alt}" height="24" />`;
 
         const card = document.createElement("article");
         card.className = "card";
         card.innerHTML = `
           <div>
             <div class="meta">
-              <span><strong>${b.label}</strong> · ${b.value}</span>
-              <span>${b.category}</span>
+              <span><strong></strong></span>
+              <span class="cat"></span>
             </div>
             <div class="badge-preview" style="margin-top:10px;">
-              <img src="${b.file}" alt="${b.label}: ${b.value}" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline';" />
-              <span style="display:none; font-size:0.8rem; color:var(--muted);">${b.label}: ${b.value} (add ${b.file})</span>
+              <img alt="" />
+              <span class="fallback" style="display:none; font-size:0.8rem; color:var(--muted);"></span>
             </div>
-            <p class="summary" style="margin-top:12px;">${b.summary}</p>
+            <p class="summary" style="margin-top:12px;"></p>
           </div>
           <div>
-            <div class="snippet" title="${md.replace(/"/g, "&quot;")}">${md}</div>
+            <div class="snippet"></div>
             <div class="card-actions" style="margin-top:10px;">
               <button type="button" class="copy-md">Copy Markdown</button>
               <button type="button" class="copy-html">Copy HTML</button>
             </div>
           </div>
         `;
+
+        /* textContent everywhere, so "<your-username>" is shown as text, not parsed as a tag */
+        card.querySelector(".meta strong").textContent = b.label;
+        card.querySelector(".meta span").append(` · ${b.value}`);
+        card.querySelector(".cat").textContent = b.category;
+        card.querySelector(".summary").textContent = b.summary || "";
+        card.querySelector(".snippet").textContent = md;
+        card.querySelector(".snippet").title = md;
+
+        const img = card.querySelector(".badge-preview img");
+        const fb = card.querySelector(".fallback");
+        img.alt = alt;
+        img.addEventListener("error", () => {
+          img.style.display = "none";
+          fb.style.display = "inline";
+          fb.textContent = `${alt} (add ${localPath(b)})`;
+        });
+        img.src = localPath(b);
 
         card.querySelector(".copy-md").addEventListener("click", (e) => copyText(md, e.currentTarget));
         card.querySelector(".copy-html").addEventListener("click", (e) => copyText(imgTag, e.currentTarget));
