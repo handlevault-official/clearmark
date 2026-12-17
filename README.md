@@ -38,12 +38,13 @@ Copy the Markdown or HTML snippet directly into your `README.md`, website footer
 
 | Badge | Category | Markdown Snippet |
 | :--- | :--- | :--- |
-| ![Human-Led Edit](https://raw.githubusercontent.com/handlevault-official/clearmark/main/assets/human-led-edit.svg) | Audio / Video | `![Human-Led Edit](https://raw.githubusercontent.com/handlevault-official/clearmark/main/assets/human-led-edit.svg)` |
-| ![AI-Assisted Audio](https://raw.githubusercontent.com/handlevault-official/clearmark/main/assets/ai-assisted-audio.svg) | Music / Sound | `![AI-Assisted Audio](https://raw.githubusercontent.com/handlevault-official/clearmark/main/assets/ai-assisted-audio.svg)` |
-| ![SynthID Tagged](https://raw.githubusercontent.com/handlevault-official/clearmark/main/assets/synthid-tagged.svg) | Verification | `![SynthID Tagged](https://raw.githubusercontent.com/handlevault-official/clearmark/main/assets/synthid-tagged.svg)` |
-| ![Code Human-Reviewed](https://raw.githubusercontent.com/handlevault-official/clearmark/main/assets/code-human-reviewed.svg) | Software | `![Code Human-Reviewed](https://raw.githubusercontent.com/handlevault-official/clearmark/main/assets/code-human-reviewed.svg)` |
-| ![Docs AI-Assisted](https://raw.githubusercontent.com/handlevault-official/clearmark/main/assets/docs-ai-assisted.svg) | Documentation | `![Docs AI-Assisted](https://raw.githubusercontent.com/handlevault-official/clearmark/main/assets/docs-ai-assisted.svg)` |
+| ![Human-Led Edit](https://raw.githubusercontent.com/handlevault-official/clearmark/main/assets/human-led-edit.svg) | Audio / Video | `![Human-Led Edit](https://raw.githubusercontent.com/<your-username>/clearmark/main/assets/human-led-edit.svg)` |
+| ![AI-Assisted Audio](https://raw.githubusercontent.com/handlevault-official/clearmark/main/assets/ai-assisted-audio.svg) | Music / Sound | `![AI-Assisted Audio](https://raw.githubusercontent.com/<your-username>/clearmark/main/assets/ai-assisted-audio.svg)` |
+| ![SynthID Tagged](https://raw.githubusercontent.com/handlevault-official/clearmark/main/assets/synthid-tagged.svg) | Verification | `![SynthID Tagged](https://raw.githubusercontent.com/<your-username>/clearmark/main/assets/synthid-tagged.svg)` |
+| ![Code Human-Reviewed](https://raw.githubusercontent.com/handlevault-official/clearmark/main/assets/code-human-reviewed.svg) | Software | `![Code Human-Reviewed](https://raw.githubusercontent.com/<your-username>/clearmark/main/assets/code-human-reviewed.svg)` |
+| ![Docs AI-Assisted](https://raw.githubusercontent.com/handlevault-official/clearmark/main/assets/docs-ai-assisted.svg) | Documentation | `![Docs AI-Assisted](https://raw.githubusercontent.com/<your-username>/clearmark/main/assets/docs-ai-assisted.svg)` |
 
+Replace `<your-username>` with the GitHub account that hosts your copy of `clearmark`.
 Only use badges that honestly describe your project.
 
 ## YouTube & Audio Descriptions
