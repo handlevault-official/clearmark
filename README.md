@@ -90,7 +90,7 @@ YouTube descriptions don't render SVG badges or Markdown image syntax (`![alt](u
 2. Paste a clear disclosure line near the bottom or credits section of the **Description**:
 ```text
 [clearmark] Audio: AI-Assisted (Google Flow Music / SynthID) · Pacing & transitions: Human-Led Edit
-3. 3. For multi-part or recurring series (such as ambient loops, radio streams, or short reminders), keep the format consistent across uploads so viewers and reviewers can spot it easily.
+3. For multi-part or recurring series (such as ambient loops, radio streams, or short reminders), keep the format consistent across uploads so viewers and reviewers can spot it easily.
 4. Click Save and check the published video description to verify spacing and readability.
 2. In Docs, Markdown & README Files
 In GitHub repositories, Markdown docs, or documentation pages that support Markdown or raw HTML, link directly to the SVG badge in handlevault-official/clearmark (or your own fork):
