@@ -81,9 +81,33 @@ clearmark/
 ├── LICENSE
 └── README.md
 
+## How to Apply in YouTube & Docs
+
+### 1. In YouTube Video Descriptions
+YouTube descriptions don't render SVG badges or Markdown image syntax (`![alt](url)`), so use clean **plain-text or bracketed disclosure lines** right inside your description box or pinned comment:
+
+1. Open **YouTube Studio** → select your video → go to **Details**.
+2. Paste a clear disclosure line near the bottom or credits section of the **Description**:
+```text
+[clearmark] Audio: AI-Assisted (Google Flow Music / SynthID) · Pacing & transitions: Human-Led Edit
+3. 3. For multi-part or recurring series (such as ambient loops, radio streams, or short reminders), keep the format consistent across uploads so viewers and reviewers can spot it easily.
+4. Click Save and check the published video description to verify spacing and readability.
+2. In Docs, Markdown & README Files
+In GitHub repositories, Markdown docs, or documentation pages that support Markdown or raw HTML, link directly to the SVG badge in handlevault-official/clearmark (or your own fork):
+
+Option A — Markdown:
+![Audio: AI-Assisted](https://raw.githubusercontent.com/handlevault-official/clearmark/main/svg/ai-assisted-audio.svg)
+
+Option B — HTML (useful for sizing or alignment in docs):
+<img src="[https://raw.githubusercontent.com/handlevault-official/clearmark/main/svg/code-human-reviewed.svg](https://raw.githubusercontent.com/handlevault-official/clearmark/main/svg/code-human-reviewed.svg)" alt="Code: Human-Reviewed" height="24" />
+1. 1. Paste the snippet at the top of your README.md, inside a Credits / Provenance section of your docs, or in your project footer.
+2. Preview the page (Ctrl/Cmd + Shift + V in most Markdown editors or the Preview tab on GitHub) to confirm the SVG loads cleanly and matches your light/dark surface.
+3. Commit your changes—no build step or external script required.
+
 Contributing
 Have a practical transparency label that creators or devs need? Open a Pull Request or start an Issue with your suggested label and use case.
 <div align="center">
+
 Maintained by Handlevault Digital Atelier (crisp-suite-hub)
 Released under the MIT License.
 </div>
