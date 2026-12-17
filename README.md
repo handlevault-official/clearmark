@@ -99,9 +99,10 @@ Option A — Markdown:
 ![Audio: AI-Assisted](https://raw.githubusercontent.com/handlevault-official/clearmark/main/svg/ai-assisted-audio.svg)
 
 Option B — HTML (useful for sizing or alignment in docs):
-<img src="[https://raw.githubusercontent.com/handlevault-official/clearmark/main/svg/code-human-reviewed.svg](https://raw.githubusercontent.com/handlevault-official/clearmark/main/svg/code-human-reviewed.svg)" alt="Code: Human-Reviewed" height="24" />
-1. 1. Paste the snippet at the top of your README.md, inside a Credits / Provenance section of your docs, or in your project footer.
-2. Preview the page (Ctrl/Cmd + Shift + V in most Markdown editors or the Preview tab on GitHub) to confirm the SVG loads cleanly and matches your light/dark surface.
+<img src="https://raw.githubusercontent.com/handlevault-official/clearmark/main/svg/code-human-reviewed.svg" alt="Code: Human-Reviewed" height="24" />
+
+1. Paste the snippet at the top of your `README.md`, inside a **Credits / Provenance** section of your docs, or in your project footer.
+2. Preview the page (`Ctrl/Cmd + Shift + V` in most Markdown editors or the **Preview** tab on GitHub) to confirm the SVG loads cleanly and matches your light/dark surface.
 3. Commit your changes—no build step or external script required.
 
 ## Transparency & Provenance
